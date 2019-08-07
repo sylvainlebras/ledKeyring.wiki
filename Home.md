@@ -13,7 +13,10 @@ While working at Wurth Elektronik I often visit customers together with our tech
  - The size of the kit is a show stopper
  - New products are launched every few months so kits are basically always outdated 
 
-## Specifications
+## The requirements
+- Get rid of the battery, it's neither ecological nor practical
+- Shrink the size so nobody will tell you he hasn't brought it with him
+- Find a format that enables regular additions when new products are launched
 
 
 
